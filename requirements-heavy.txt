@@ -8,4 +8,4 @@
 # path saves ~5 minutes per GitHub Actions run.
 
 tensorflow>=2.22.0
-torch>=2.15.0
+torch>=2.16.0
